@@ -1,0 +1,11 @@
+ALMANAQUE - COMO GERAR O APK (GitHub)
+
+1. No GitHub, abra o repositorio Almanaque. Add file > Upload files.
+2. Arraste TODO o conteudo desta pasta (inclusive a pasta oculta .github).
+   Se a .github nao subir: Add file > Create new file, nome
+   .github/workflows/build.yml, e cole o conteudo do arquivo build.yml.
+3. Aba Actions > Build APK > aguarde uns 5 minutos.
+4. Baixe o artefato Almanaque-apk, descompacte e instale o app-debug.apk.
+
+So atualizar o app depois? Troque apenas app/src/main/assets/index.html
+(enviar um arquivo com o mesmo nome substitui o antigo).
