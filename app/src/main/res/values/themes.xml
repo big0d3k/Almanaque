@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Almanaque" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#0A0606</item>
+        <item name="android:statusBarColor">#0A0606</item>
+        <item name="android:navigationBarColor">#0A0606</item>
+    </style>
+</resources>
