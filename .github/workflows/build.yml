@@ -7,6 +7,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Usar o index.html da raiz como app
+        run: |
+          mkdir -p app/src/main/assets
+          if [ -f index.html ]; then cp index.html app/src/main/assets/index.html; fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
